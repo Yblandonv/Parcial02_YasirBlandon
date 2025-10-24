@@ -2,9 +2,11 @@
 
 El microservicio funciona de forma independiente:
 
-Recibe un numero
-Calcula su factorial
-Devuelve el resultado en JSON 
+- Recibe un numero
+  
+- Calcula su factorial
+  
+- Devuelve el resultado en JSON 
 
 
 ## Objetivo:
@@ -15,8 +17,9 @@ En el caso que queramos que se comunique con otro servicio que se encargue de gu
 
 ### 1. Separación de responsabilidades
 
-El servicio A (el original que implementé) seguira haciendo el calculo y entregando el JSON
-El servicio B (el nuevo) seria el responsable de guardar los datos en una base de datos (por ejemplo MongoDB, MySQL, PostgreSQL, etc)
+- El servicio A (el original que implementé) seguira haciendo el calculo y entregando el JSON
+- 
+- El servicio B (el nuevo) seria el responsable de guardar los datos en una base de datos (por ejemplo MongoDB, MySQL, PostgreSQL, etc)
 
 Esto con la intención de mantener el principio de bajo acoplamiento entre los microservicios.
 
@@ -63,9 +66,11 @@ def guardar():
 
 Ambos microservicios podrian ejecutarse:
 
-en contenedores separados de docker 
-comunicandose por una red interna 
-con una base de datos conectada solo al servicio B
+- en contenedores separados de docker
+  
+- comunicandose por una red interna
+  
+- con una base de datos conectada solo al servicio B
 
 ## En conclusion:
 
