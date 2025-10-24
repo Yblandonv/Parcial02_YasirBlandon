@@ -80,6 +80,14 @@ Si el microservicio tuviera que comunicarse con otro servicio que almacena el hi
 
 ## Forma de probar el microservicio:
 
+Ejecutar el proyecto de la siguiente forma:
+
+```bash
+python app.py
+```
+
+Abrir el navegador y ejecutar (modificar numero si se prefiere):
+
 ```bash
 http://127.0.0.1:5000/numero/5
 ```
