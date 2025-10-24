@@ -18,7 +18,7 @@ En el caso que queramos que se comunique con otro servicio que se encargue de gu
 ### 1. Separación de responsabilidades
 
 - El servicio A (el original que implementé) seguira haciendo el calculo y entregando el JSON
-- 
+  
 - El servicio B (el nuevo) seria el responsable de guardar los datos en una base de datos (por ejemplo MongoDB, MySQL, PostgreSQL, etc)
 
 Esto con la intención de mantener el principio de bajo acoplamiento entre los microservicios.
