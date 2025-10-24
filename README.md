@@ -75,3 +75,11 @@ Ambos microservicios podrian ejecutarse:
 ## En conclusion:
 
 Si el microservicio tuviera que comunicarse con otro servicio que almacena el historial de calculos, el diseño se modificaria para incluir dos microservicios independientes: uno encargado del calculo y otro responsable de guardar los resultados. El primero seguiria recibiendo un numero, calculando su factorial y devolviendo el JSON, pero ademas enviaria estos datos mediante una peticion HTTP al segundo servicio que gestionaria el almacenamiento en la base de datos
+
+---
+
+## Forma de probar el microservicio:
+
+```bash
+http://127.0.0.1:5000/numero/5
+```
